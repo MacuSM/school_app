@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Amangwane High School (Info & Updates)</title>
+  <link rel="stylesheet" href="/public/styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>School App</h1>
+      <div id="auth">
+        <button id="loginBtn">Admin Login</button>
+        <button id="logoutBtn" style="display:none">Logout</button>
+      </div>
+    </header>
+
+    <nav>
+      <button data-view="events" class="nav-btn">Events</button>
+      <button data-view="gallery" class="nav-btn">Gallery</button>
+      <button data-view="partners" class="nav-btn">Partners</button>
+      <button data-view="announcements" class="nav-btn">Announcements</button>
+    </nav>
+
+    <main id="main">
+      <!-- content injected by JS -->
+    </main>
+
+    <footer>Simple school app — editable source</footer>
+  </div>
+
+  <!-- Modal login -->
+  <div id="loginModal" class="modal" style="display:none">
+    <div class="modal-content">
+      <h3>Admin login</h3>
+      <input id="email" placeholder="email" />
+      <input id="password" placeholder="password" type="password" />
+      <button id="doLogin">Login</button>
+      <button id="closeLogin">Close</button>
+    </div>
+  </div>
+
+  <script src="/public/app.js"></script>
+</body>
+</html>
